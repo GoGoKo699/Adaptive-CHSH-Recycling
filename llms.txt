@@ -1,0 +1,16 @@
+# Reusing one Bell pair after every answer
+
+One Bell pair supports CHSH excess ε for order 1/ε rounds after every public history and order log(1/ε) rounds after every complete record. Both parties answer fresh questions with communication only between rounds.
+
+One initial Bell pair, no postselection, fresh questions for both parties and free classical communication only between rounds. The estimates give asymptotic orders for small positive excess. They do not determine the best constant or certify a violation from one observed win.
+
+## Questions
+
+- [Why does the available history change the duration?](science/histories.md) Specify what is conditioned on, analyze the random schedule and bound the remaining concurrence.
+- [How is entanglement preserved even on rare outcomes?](science/filters.md) Construct full-rank effects and a deterministic conversion that works for all question and answer pairs.
+- [Which experiments or analytic limits are checked?](verification/README.md)
+- [How does this differ from earlier results?](references/related-work.md)
+- [Where are the primary sources?](references/bibliography.md)
+- [Which prerequisites lead to the proof?](learning/README.md) The 30 milestones are ordered by dependency.
+- [How do the textbook definitions translate?](learning/bridge.md)
+- [Where should I start?](README.md)
